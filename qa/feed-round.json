@@ -1,0 +1,244 @@
+{
+  "steps": [
+    {
+      "id": "play",
+      "name": "点击唱片开始听第一题",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.63,
+        "y": 0.433
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "playing-label.png"
+      }
+    },
+    {
+      "id": "q1",
+      "name": "选 B，等第 2 题亮起",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.36897682445759367,
+          "y": 0.2956636005256242,
+          "width": 0.02564102564102564,
+          "height": 0.013140604467805518,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q2",
+      "name": "选 B，等第 3 题亮起",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.40274901380670614,
+          "y": 0.2956636005256242,
+          "width": 0.02564102564102564,
+          "height": 0.013140604467805518,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q3",
+      "name": "选 B，等第 4 题亮起",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.43652120315581855,
+          "y": 0.2956636005256242,
+          "width": 0.02564102564102564,
+          "height": 0.013140604467805518,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q4",
+      "name": "选 B，等第 5 题亮起",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.47029339250493096,
+          "y": 0.2956636005256242,
+          "width": 0.02564102564102564,
+          "height": 0.013140604467805518,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q5",
+      "name": "选 B，等第 6 题亮起",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.5040655818540434,
+          "y": 0.2956636005256242,
+          "width": 0.02564102564102564,
+          "height": 0.013140604467805518,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q6",
+      "name": "选 B，等第 7 题亮起",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.5378377712031558,
+          "y": 0.2956636005256242,
+          "width": 0.02564102564102564,
+          "height": 0.013140604467805518,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q7",
+      "name": "选 B，等第 8 题亮起",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.5716099605522682,
+          "y": 0.2956636005256242,
+          "width": 0.02564102564102564,
+          "height": 0.013140604467805518,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q8",
+      "name": "选 B，等第 9 题亮起",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.6053821499013807,
+          "y": 0.2956636005256242,
+          "width": 0.02564102564102564,
+          "height": 0.013140604467805518,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q9",
+      "name": "选 B，等第 10 题亮起",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.639154339250493,
+          "y": 0.2956636005256242,
+          "width": 0.02564102564102564,
+          "height": 0.013140604467805518,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q10",
+      "name": "选完第十题显示成绩",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.18,
+          "y": 0.294,
+          "width": 0.126,
+          "height": 0.018,
+          "min_fraction": 0.35
+        }
+      }
+    },
+    {
+      "id": "list",
+      "name": "点回听本局歌单进入全屏",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

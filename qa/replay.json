@@ -1,0 +1,113 @@
+{
+  "steps": [
+    {
+      "id": "end-of-clip",
+      "name": "听完 6 秒，页面显示再听一次",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.63,
+        "y": 0.433
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "replay-label.png"
+      }
+    },
+    {
+      "id": "replay",
+      "name": "点波形再听，回到播放中",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.565
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "playing-label.png",
+        "disappear": "replay-label.png"
+      }
+    },
+    {
+      "id": "enter",
+      "name": "保持原题进入全屏",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "id": "detail-pause",
+      "name": "详情点唱片暂停",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.65,
+        "y": 0.449
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.257,
+          "y": 0.607,
+          "width": 0.15,
+          "height": 0.02,
+          "min_fraction": 0.1
+        }
+      }
+    },
+    {
+      "id": "detail-resume",
+      "name": "点播放栏继续",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.62
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.257,
+          "y": 0.607,
+          "width": 0.15,
+          "height": 0.02,
+          "min_fraction": 0.1
+        }
+      }
+    },
+    {
+      "id": "detail-pick",
+      "name": "选择 D 并查看答案",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.69,
+        "y": 0.8
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.553,
+          "y": 0.779,
+          "width": 0.272,
+          "height": 0.043,
+          "min_fraction": 0.22
+        }
+      }
+    }
+  ]
+}

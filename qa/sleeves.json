@@ -1,0 +1,219 @@
+{
+  "steps": [
+    {
+      "id": "play",
+      "name": "点击唱片开始听第一题",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.63,
+        "y": 0.433
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "playing-label.png"
+      }
+    },
+    {
+      "id": "cover-1",
+      "name": "回答第 1 题，封套切换到本题专辑图",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.26,
+          "y": 0.371,
+          "width": 0.17,
+          "height": 0.09,
+          "min_fraction": 0.45
+        },
+        "disappear": "sleeve-shared.png"
+      }
+    },
+    {
+      "id": "return-1",
+      "name": "揭晓时重复点击无效，等第 2 题恢复五人封套",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "sleeve-shared.png"
+      }
+    },
+    {
+      "id": "cover-2",
+      "name": "回答第 2 题，封套切换到本题专辑图",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.26,
+          "y": 0.371,
+          "width": 0.17,
+          "height": 0.09,
+          "min_fraction": 0.45
+        },
+        "disappear": "sleeve-shared.png"
+      }
+    },
+    {
+      "id": "return-2",
+      "name": "揭晓时重复点击无效，等第 3 题恢复五人封套",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "sleeve-shared.png"
+      }
+    },
+    {
+      "id": "cover-3",
+      "name": "回答第 3 题，封套切换到本题专辑图",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.26,
+          "y": 0.371,
+          "width": 0.17,
+          "height": 0.09,
+          "min_fraction": 0.45
+        },
+        "disappear": "sleeve-shared.png"
+      }
+    },
+    {
+      "id": "return-3",
+      "name": "揭晓时重复点击无效，等第 4 题恢复五人封套",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "sleeve-shared.png"
+      }
+    },
+    {
+      "id": "cover-4",
+      "name": "回答第 4 题，封套切换到本题专辑图",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.26,
+          "y": 0.371,
+          "width": 0.17,
+          "height": 0.09,
+          "min_fraction": 0.45
+        },
+        "disappear": "sleeve-shared.png"
+      }
+    },
+    {
+      "id": "return-4",
+      "name": "揭晓时重复点击无效，等第 5 题恢复五人封套",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "sleeve-shared.png"
+      }
+    },
+    {
+      "id": "cover-5",
+      "name": "回答第 5 题，封套切换到本题专辑图",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.26,
+          "y": 0.371,
+          "width": 0.17,
+          "height": 0.09,
+          "min_fraction": 0.45
+        },
+        "disappear": "sleeve-shared.png"
+      }
+    },
+    {
+      "id": "return-5",
+      "name": "揭晓时重复点击无效，等第 6 题恢复五人封套",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.67,
+        "y": 0.65
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "sleeve-shared.png"
+      }
+    },
+    {
+      "id": "list",
+      "name": "进入全屏继续听第 6 题",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

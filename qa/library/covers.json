@@ -1,0 +1,373 @@
+[
+  {
+    "take": 1,
+    "album": "1.NewJeans 1st EP 'New Jeans' (2022)",
+    "source": "03. Cookie.flac",
+    "hash": "322f18efdcefe80eb36542643ecfe8a3df8a0b9be85e1e11dbf99130031b559d",
+    "cell": 0
+  },
+  {
+    "take": 2,
+    "album": "2.Ditto (2022)",
+    "source": "01. Ditto.flac",
+    "hash": "d4cafff266dae1beff8f0e680b70aec8decce02e21508a3bcb9a527301c4ba34",
+    "cell": 1
+  },
+  {
+    "take": 3,
+    "album": "1.NewJeans 1st EP 'New Jeans' (2022)",
+    "source": "02. Hype Boy.flac",
+    "hash": "322f18efdcefe80eb36542643ecfe8a3df8a0b9be85e1e11dbf99130031b559d",
+    "cell": 0
+  },
+  {
+    "take": 4,
+    "album": "6.NewJeans 2nd EP 'Get Up'(2023)",
+    "source": "02. Super Shy.flac",
+    "hash": "79a418859fb4987d042708528fb792998a540dcd9c90a2d96dcc26d40304206b",
+    "cell": 2
+  },
+  {
+    "take": 5,
+    "album": "6.NewJeans 2nd EP 'Get Up'(2023)",
+    "source": "03. ETA.flac",
+    "hash": "79a418859fb4987d042708528fb792998a540dcd9c90a2d96dcc26d40304206b",
+    "cell": 2
+  },
+  {
+    "take": 6,
+    "album": "1.NewJeans 1st EP 'New Jeans' (2022)",
+    "source": "01. Attention.flac",
+    "hash": "322f18efdcefe80eb36542643ecfe8a3df8a0b9be85e1e11dbf99130031b559d",
+    "cell": 0
+  },
+  {
+    "take": 7,
+    "album": "12.Supernatural (2024)",
+    "source": "01. Supernatural.flac",
+    "hash": "5638c734515e82f3c2f736be6941fe984413032bb7455588dcd763871701bbf1",
+    "cell": 3
+  },
+  {
+    "take": 8,
+    "album": "11.How Sweet (2024)",
+    "source": "01. How Sweet.flac",
+    "hash": "3961581cea695aae2517f798e852bd82b76d15487e88790c398dd46c54b42d6d",
+    "cell": 4
+  },
+  {
+    "take": 9,
+    "album": "8.GODS (2023)",
+    "source": "01. GODS.flac",
+    "hash": "1944de632d361aea1f48f04c8a3d965743561a36b4b498109f69e69b736a5f74",
+    "cell": 5
+  },
+  {
+    "take": 10,
+    "album": "6.NewJeans 2nd EP 'Get Up'(2023)",
+    "source": "01. New Jeans.flac",
+    "hash": "79a418859fb4987d042708528fb792998a540dcd9c90a2d96dcc26d40304206b",
+    "cell": 2
+  },
+  {
+    "take": 11,
+    "album": "11.How Sweet (2024)",
+    "source": "02. Bubble Gum.flac",
+    "hash": "3961581cea695aae2517f798e852bd82b76d15487e88790c398dd46c54b42d6d",
+    "cell": 4
+  },
+  {
+    "take": 12,
+    "album": "1.NewJeans 1st EP 'New Jeans' (2022)",
+    "source": "04. Hurt.flac",
+    "hash": "322f18efdcefe80eb36542643ecfe8a3df8a0b9be85e1e11dbf99130031b559d",
+    "cell": 0
+  },
+  {
+    "take": 13,
+    "album": "3.NewJeans 'OMG' (2023)",
+    "source": "01. OMG.flac",
+    "hash": "d52a7ad30ebf5358b73c5ab96ae7bddd30d09253754805ce2c412e86f686a934",
+    "cell": 6
+  },
+  {
+    "take": 14,
+    "album": "6.NewJeans 2nd EP 'Get Up'(2023)",
+    "source": "05. Get Up.flac",
+    "hash": "79a418859fb4987d042708528fb792998a540dcd9c90a2d96dcc26d40304206b",
+    "cell": 2
+  },
+  {
+    "take": 15,
+    "album": "6.NewJeans 2nd EP 'Get Up'(2023)",
+    "source": "04. Cool With You.flac",
+    "hash": "79a418859fb4987d042708528fb792998a540dcd9c90a2d96dcc26d40304206b",
+    "cell": 2
+  },
+  {
+    "take": 16,
+    "album": "6.NewJeans 2nd EP 'Get Up'(2023)",
+    "source": "06. ASAP.flac",
+    "hash": "79a418859fb4987d042708528fb792998a540dcd9c90a2d96dcc26d40304206b",
+    "cell": 2
+  },
+  {
+    "take": 17,
+    "album": "4.Zero (2023)",
+    "source": "01. Zero.flac",
+    "hash": "d32c6732f80dcbc8339ce52507f3d3198caf7e9f90a20a8c0c92569a3522bafb",
+    "cell": 7
+  },
+  {
+    "take": 18,
+    "album": "12.Supernatural (2024)",
+    "source": "02. Right Now.flac",
+    "hash": "5638c734515e82f3c2f736be6941fe984413032bb7455588dcd763871701bbf1",
+    "cell": 3
+  },
+  {
+    "take": 19,
+    "album": "5.Be Who You Are (Real Magic) (2023)",
+    "source": "01. Be Who You Are (Real Magic).flac",
+    "hash": "194de0f8a611a07f3586ee7e0e38da3278b7e44d0c614586257bd71f50ab176d",
+    "cell": 8
+  },
+  {
+    "take": 20,
+    "album": "7.A Time Called You (Music from The Netflix Series) (2023)",
+    "source": "01. Beautiful Restriction.flac",
+    "hash": "dcaed4e7ecdf8ee62c2921b76f95f80b9b95455817547dd2abb5d04db1a82273",
+    "cell": 9
+  },
+  {
+    "take": 21,
+    "album": "9.NewJeans X MY DEMON (2023)",
+    "source": "01. Our Night is more beautiful than your Day.flac",
+    "hash": "80758f98a29f25cd7c35d0470cd9fe67aec05f24b1b756f99494ac901dcb6edd",
+    "cell": 10
+  },
+  {
+    "take": 22,
+    "album": "10.NJWMX (2023)",
+    "source": "05. Cookie (FRNK Remix).flac",
+    "hash": "f24e53c017f7fa1889c68fdac35f0f4338be20e9c78f3b7a362fa1444f5f453d",
+    "cell": 11
+  },
+  {
+    "take": 23,
+    "album": "10.NJWMX (2023)",
+    "source": "01. Ditto (250 Remix).flac",
+    "hash": "f24e53c017f7fa1889c68fdac35f0f4338be20e9c78f3b7a362fa1444f5f453d",
+    "cell": 11
+  },
+  {
+    "take": 24,
+    "album": "10.NJWMX (2023)",
+    "source": "04. Hype Boy (250 Remix).flac",
+    "hash": "f24e53c017f7fa1889c68fdac35f0f4338be20e9c78f3b7a362fa1444f5f453d",
+    "cell": 11
+  },
+  {
+    "take": 25,
+    "album": "6.NewJeans 2nd EP 'Get Up'(2023)",
+    "source": "02. Super Shy.flac",
+    "hash": "79a418859fb4987d042708528fb792998a540dcd9c90a2d96dcc26d40304206b",
+    "cell": 2
+  },
+  {
+    "take": 26,
+    "album": "6.NewJeans 2nd EP 'Get Up'(2023)",
+    "source": "03. ETA.flac",
+    "hash": "79a418859fb4987d042708528fb792998a540dcd9c90a2d96dcc26d40304206b",
+    "cell": 2
+  },
+  {
+    "take": 27,
+    "album": "10.NJWMX (2023)",
+    "source": "03. Attention (250 Remix).flac",
+    "hash": "f24e53c017f7fa1889c68fdac35f0f4338be20e9c78f3b7a362fa1444f5f453d",
+    "cell": 11
+  },
+  {
+    "take": 28,
+    "album": "12.Supernatural (2024)",
+    "source": "01. Supernatural.flac",
+    "hash": "5638c734515e82f3c2f736be6941fe984413032bb7455588dcd763871701bbf1",
+    "cell": 3
+  },
+  {
+    "take": 29,
+    "album": "11.How Sweet (2024)",
+    "source": "01. How Sweet.flac",
+    "hash": "3961581cea695aae2517f798e852bd82b76d15487e88790c398dd46c54b42d6d",
+    "cell": 4
+  },
+  {
+    "take": 30,
+    "album": "8.GODS (2023)",
+    "source": "01. GODS.flac",
+    "hash": "1944de632d361aea1f48f04c8a3d965743561a36b4b498109f69e69b736a5f74",
+    "cell": 5
+  },
+  {
+    "take": 31,
+    "album": "6.NewJeans 2nd EP 'Get Up'(2023)",
+    "source": "01. New Jeans.flac",
+    "hash": "79a418859fb4987d042708528fb792998a540dcd9c90a2d96dcc26d40304206b",
+    "cell": 2
+  },
+  {
+    "take": 32,
+    "album": "11.How Sweet (2024)",
+    "source": "02. Bubble Gum.flac",
+    "hash": "3961581cea695aae2517f798e852bd82b76d15487e88790c398dd46c54b42d6d",
+    "cell": 4
+  },
+  {
+    "take": 33,
+    "album": "10.NJWMX (2023)",
+    "source": "06. Hurt (250 Remix).flac",
+    "hash": "f24e53c017f7fa1889c68fdac35f0f4338be20e9c78f3b7a362fa1444f5f453d",
+    "cell": 11
+  },
+  {
+    "take": 34,
+    "album": "10.NJWMX (2023)",
+    "source": "02. OMG (FRNK Remix).flac",
+    "hash": "f24e53c017f7fa1889c68fdac35f0f4338be20e9c78f3b7a362fa1444f5f453d",
+    "cell": 11
+  },
+  {
+    "take": 35,
+    "album": "6.NewJeans 2nd EP 'Get Up'(2023)",
+    "source": "05. Get Up.flac",
+    "hash": "79a418859fb4987d042708528fb792998a540dcd9c90a2d96dcc26d40304206b",
+    "cell": 2
+  },
+  {
+    "take": 36,
+    "album": "6.NewJeans 2nd EP 'Get Up'(2023)",
+    "source": "04. Cool With You.flac",
+    "hash": "79a418859fb4987d042708528fb792998a540dcd9c90a2d96dcc26d40304206b",
+    "cell": 2
+  },
+  {
+    "take": 37,
+    "album": "6.NewJeans 2nd EP 'Get Up'(2023)",
+    "source": "06. ASAP.flac",
+    "hash": "79a418859fb4987d042708528fb792998a540dcd9c90a2d96dcc26d40304206b",
+    "cell": 2
+  },
+  {
+    "take": 38,
+    "album": "4.Zero (2023)",
+    "source": "01. Zero (J.I.D Remix).flac",
+    "hash": "570bc398315c0f1cae18eb84f457703e44eb9bfc0c401c16cdc8346d5df54f9a",
+    "cell": 12
+  },
+  {
+    "take": 39,
+    "album": "12.Supernatural (2024)",
+    "source": "02. Right Now.flac",
+    "hash": "5638c734515e82f3c2f736be6941fe984413032bb7455588dcd763871701bbf1",
+    "cell": 3
+  },
+  {
+    "take": 40,
+    "album": "5.Be Who You Are (Real Magic) (2023)",
+    "source": "01. Be Who You Are (Real Magic).flac",
+    "hash": "194de0f8a611a07f3586ee7e0e38da3278b7e44d0c614586257bd71f50ab176d",
+    "cell": 8
+  },
+  {
+    "take": 41,
+    "album": "7.A Time Called You (Music from The Netflix Series) (2023)",
+    "source": "01. Beautiful Restriction.flac",
+    "hash": "dcaed4e7ecdf8ee62c2921b76f95f80b9b95455817547dd2abb5d04db1a82273",
+    "cell": 9
+  },
+  {
+    "take": 42,
+    "album": "9.NewJeans X MY DEMON (2023)",
+    "source": "01. Our Night is more beautiful than your Day.flac",
+    "hash": "80758f98a29f25cd7c35d0470cd9fe67aec05f24b1b756f99494ac901dcb6edd",
+    "cell": 10
+  },
+  {
+    "take": 43,
+    "album": "10.NJWMX (2023)",
+    "source": "11. Cookie (FRNK Remix) (Instrumental).flac",
+    "hash": "d955dcf621ddae66db082754df5f05cfdea2d16fbf207b4332eb2820a88fdaef",
+    "cell": 11
+  },
+  {
+    "take": 44,
+    "album": "10.NJWMX (2023)",
+    "source": "07. Ditto (250 Remix) (Instrumental).flac",
+    "hash": "d955dcf621ddae66db082754df5f05cfdea2d16fbf207b4332eb2820a88fdaef",
+    "cell": 11
+  },
+  {
+    "take": 45,
+    "album": "10.NJWMX (2023)",
+    "source": "10. Hype Boy (250 Remix) (Instrumental).flac",
+    "hash": "d955dcf621ddae66db082754df5f05cfdea2d16fbf207b4332eb2820a88fdaef",
+    "cell": 11
+  },
+  {
+    "take": 46,
+    "album": "10.NJWMX (2023)",
+    "source": "09. Attention (250 Remix) (Instrumental).flac",
+    "hash": "d955dcf621ddae66db082754df5f05cfdea2d16fbf207b4332eb2820a88fdaef",
+    "cell": 11
+  },
+  {
+    "take": 47,
+    "album": "12.Supernatural (2024)",
+    "source": "03. Supernatural (Instrumental).flac",
+    "hash": "5638c734515e82f3c2f736be6941fe984413032bb7455588dcd763871701bbf1",
+    "cell": 3
+  },
+  {
+    "take": 48,
+    "album": "11.How Sweet (2024)",
+    "source": "03. How Sweet (Instrumental).flac",
+    "hash": "3961581cea695aae2517f798e852bd82b76d15487e88790c398dd46c54b42d6d",
+    "cell": 4
+  },
+  {
+    "take": 49,
+    "album": "11.How Sweet (2024)",
+    "source": "04. Bubble Gum (Instrumental).flac",
+    "hash": "3961581cea695aae2517f798e852bd82b76d15487e88790c398dd46c54b42d6d",
+    "cell": 4
+  },
+  {
+    "take": 50,
+    "album": "10.NJWMX (2023)",
+    "source": "12. Hurt (250 Remix) (Instrumental).flac",
+    "hash": "d955dcf621ddae66db082754df5f05cfdea2d16fbf207b4332eb2820a88fdaef",
+    "cell": 11
+  },
+  {
+    "take": 51,
+    "album": "10.NJWMX (2023)",
+    "source": "08. OMG (FRNK Remix) (Instrumental).flac",
+    "hash": "d955dcf621ddae66db082754df5f05cfdea2d16fbf207b4332eb2820a88fdaef",
+    "cell": 11
+  },
+  {
+    "take": 52,
+    "album": "12.Supernatural (2024)",
+    "source": "04. Right Now (Instrumental).flac",
+    "hash": "5638c734515e82f3c2f736be6941fe984413032bb7455588dcd763871701bbf1",
+    "cell": 3
+  },
+  {
+    "take": 53,
+    "album": "9.NewJeans X MY DEMON (2023)",
+    "source": "02. Our Night is more beautiful than your Day (Inst.).flac",
+    "hash": "80758f98a29f25cd7c35d0470cd9fe67aec05f24b1b756f99494ac901dcb6edd",
+    "cell": 10
+  }
+]

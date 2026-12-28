@@ -1,0 +1,12 @@
+{
+  "name": "newjeans-song-quiz",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "art": "node tools/art.mjs",
+    "font": "python tools/font.py",
+    "audio": "python tools/prepare_audio.py && node tools/covers.mjs",
+    "test": "node --test qa/*.test.mjs"
+  },
+  "devDependencies": { "sharp": "0.35.6" }
+}

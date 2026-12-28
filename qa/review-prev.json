@@ -1,0 +1,250 @@
+{
+  "steps": [
+    {
+      "id": "open",
+      "name": "打开全屏并自动试听",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.82
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "id": "q1",
+      "name": "第 1 题选 A，等第 2 颗心亮起",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.3,
+        "y": 0.704
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.3560848126232742,
+          "y": 0.2796208530805687,
+          "width": 0.02564102564102564,
+          "height": 0.013033175355450236,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q2",
+      "name": "第 2 题选 A，等第 3 颗心亮起",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.3,
+        "y": 0.704
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.3935404339250493,
+          "y": 0.2796208530805687,
+          "width": 0.02564102564102564,
+          "height": 0.013033175355450236,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q3",
+      "name": "第 3 题选 A，等第 4 颗心亮起",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.3,
+        "y": 0.704
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.43099605522682444,
+          "y": 0.2796208530805687,
+          "width": 0.02564102564102564,
+          "height": 0.013033175355450236,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q4",
+      "name": "第 4 题选 A，等第 5 颗心亮起",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.3,
+        "y": 0.704
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.4684516765285996,
+          "y": 0.2796208530805687,
+          "width": 0.02564102564102564,
+          "height": 0.013033175355450236,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q5",
+      "name": "第 5 题选 A，等第 6 颗心亮起",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.3,
+        "y": 0.704
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.5059072978303748,
+          "y": 0.2796208530805687,
+          "width": 0.02564102564102564,
+          "height": 0.013033175355450236,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q6",
+      "name": "第 6 题选 A，等第 7 颗心亮起",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.3,
+        "y": 0.704
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.54336291913215,
+          "y": 0.2796208530805687,
+          "width": 0.02564102564102564,
+          "height": 0.013033175355450236,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q7",
+      "name": "第 7 题选 A，等第 8 颗心亮起",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.3,
+        "y": 0.704
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.5808185404339251,
+          "y": 0.2796208530805687,
+          "width": 0.02564102564102564,
+          "height": 0.013033175355450236,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q8",
+      "name": "第 8 题选 A，等第 9 颗心亮起",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.3,
+        "y": 0.704
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.6182741617357002,
+          "y": 0.2796208530805687,
+          "width": 0.02564102564102564,
+          "height": 0.013033175355450236,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q9",
+      "name": "第 9 题选 A，等第 10 颗心亮起",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.3,
+        "y": 0.704
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.6557297830374753,
+          "y": 0.2796208530805687,
+          "width": 0.02564102564102564,
+          "height": 0.013033175355450236,
+          "min_fraction": 0.3
+        }
+      }
+    },
+    {
+      "id": "q10",
+      "name": "答完第十题，显示成绩",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.3,
+        "y": 0.704
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.155,
+          "y": 0.28,
+          "width": 0.134,
+          "height": 0.018,
+          "min_fraction": 0.46
+        }
+      }
+    },
+    {
+      "id": "review-last",
+      "name": "从第一首向前循环到第十首",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.183,
+        "y": 0.805
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.435,
+          "y": 0.809,
+          "width": 0.132,
+          "height": 0.021,
+          "min_fraction": 0.16
+        }
+      }
+    }
+  ]
+}

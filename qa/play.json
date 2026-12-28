@@ -1,0 +1,118 @@
+{
+  "steps": [
+    {
+      "id": "feed-listen",
+      "name": "点唱片播放",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.63,
+        "y": 0.433
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.265,
+          "y": 0.555,
+          "width": 0.19,
+          "height": 0.022,
+          "min_fraction": 0.1
+        }
+      }
+    },
+    {
+      "id": "feed-pause",
+      "name": "再点暂停",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.63,
+        "y": 0.433
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.265,
+          "y": 0.555,
+          "width": 0.19,
+          "height": 0.022,
+          "min_fraction": 0.1
+        }
+      }
+    },
+    {
+      "id": "feed-resume",
+      "name": "点波形继续",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.565
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.265,
+          "y": 0.555,
+          "width": 0.19,
+          "height": 0.022,
+          "min_fraction": 0.1
+        }
+      }
+    },
+    {
+      "id": "select",
+      "name": "选 A 看揭晓",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.33,
+        "y": 0.645
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.19,
+          "y": 0.62,
+          "width": 0.27,
+          "height": 0.05,
+          "min_fraction": 0.25
+        }
+      }
+    },
+    {
+      "id": "full",
+      "name": "全屏猜歌",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.815
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "id": "back",
+      "name": "返回后二次进入",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.815
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}
